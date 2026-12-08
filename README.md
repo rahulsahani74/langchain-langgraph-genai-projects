@@ -1,3 +1,14 @@
+<div align="center">
+
+<img src="assets/genai-portfolio-banner.png" width="100%" alt="GenAI and Agentic AI Portfolio Banner">
+
+# Generative AI & Agentic AI Projects
+
+**20 Jupyter Notebooks | LangChain | LangGraph | RAG | AI Agents**
+
+</div>
+
+
 # 🤖 Generative AI & Agentic Systems Portfolio (LangChain + LangGraph + RAG)
 
 A comprehensive collection of **Agentic AI applications, RAG pipelines, SQL & Search agents, and 20 hands-on LangChain & LangGraph notebooks** — culminating in a flagship **Multi-Agent Blog Generator** with self-correction loops and Human-in-the-Loop (HITL) checkpoints.
