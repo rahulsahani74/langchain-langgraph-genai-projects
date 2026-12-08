@@ -1,0 +1,19 @@
+# Secrets & Environment
+.env
+env/
+.venv/
+venv/
+
+# Python & Jupyter Cache
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Generated Databases, Vector Stores & Outputs
+*.db
+*.sqlite3
+note books/vector_db/
+**/outputs/
+
+# Large / Personal Reference Files
+doc_files/
